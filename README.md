@@ -8,6 +8,9 @@
 | `LegendaryRacing_ApexGT_original.html` | 원본 |
 | `docs/` | v2 설계·작업 계획 |
 
+## 웹에서 플레이
+GitHub Pages: https://slam202.github.io/legendary-racing/
+
 ## v2 주요 기능
 - 운전감 보강(코너 과속 시 밀림·스핀), 드리프트 + 부스트(Shift / 패드 B·RB)
 - 선택형 피트(Space / 패드 A), 타이어 마모
